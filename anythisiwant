@@ -1,0 +1,5 @@
+owner_name = input("Enter pet owner's name:")
+pet_name = input("Enter pet's name: ")
+pet_age = int(input("Enter pet's age: "))
+appointment_type = input("Enter appointment type: ")
+print(f"Appointment confirmed for: {owner_name}. pet: {pet_name}. age: {pet_age}, Booked in for: {appointment_type}.")
